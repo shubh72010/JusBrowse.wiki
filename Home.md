@@ -1,3 +1,5 @@
+![alt](https://media.discordapp.net/attachments/1058483802588061870/1479004095682445342/image.png?ex=69aa7566&is=69a923e6&hm=6bab68a4ddb863854b1dcfb0e5607dd999fe6c3345350c54aecda7eeb765a7e4&=&format=webp&quality=lossless&width=1128&height=747)
+
 # 🌐 JusBrowse Wiki
 
 Welcome to the official JusBrowse Wiki. JusBrowse is a **Stealth-First**, high-security, privacy-focused Android web browser built with Jetpack Compose.
