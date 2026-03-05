@@ -7,19 +7,19 @@ Our goal is to provide a browsing experience that is completely decoupled from t
 
 ## 📚 Table of Contents
 
-### 1. [Features](Features.md)
+### 1. [Features](https://github.com/shubh72010/JusBrowse/wiki/JusBrowse-Features)
 Explore the unique capabilities of JusBrowse, from the **Airlock** media extraction system to **Golden Personas**.
 
-### 2. [System Architecture](Architecture.md)
+### 2. [System Architecture](https://github.com/shubh72010/JusBrowse/wiki/JusBrowse-Architecture)
 A technical deep-dive into how JusBrowse is built, the Layer 1-4 separation, and the core engines.
 
-### 3. [Security & Privacy](Security-and-Privacy.md)
+### 3. [Security & Privacy](https://github.com/shubh72010/JusBrowse/wiki/Security-&-Privacy)
 Learn about our Version 4 Fingerprinting Protection, the **Ghost Cookie Jar**, and how we handle network interception.
 
-### 4. [Design System](Design-System.md)
+### 4. [Design System](https://github.com/shubh72010/JusBrowse/wiki/Design-System)
 Understand our Glassmorphism UI principles and the custom Compose components that make JusBrowse feel premium.
 
-### 5. [Developer Guide](Developer-Guide.md)
+### 5. [Developer Guide](https://github.com/shubh72010/JusBrowse/wiki/Developer-Guide)
 Want to contribute? Check out the setup instructions, project structure, and coding standards.
 
 ---
